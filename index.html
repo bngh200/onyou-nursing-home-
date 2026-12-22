@@ -1,0 +1,1200 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>온유한요양원 공식 안내</title>
+<meta name="description" content="인천광역시 미추홀구 주안로 150(주안동) 온유한요양원 공식 안내 홈페이지. 주안역 4번 출구 도보 500m, 인천사랑병원 530m, 2011년 지정 15년 운영, 정원 99명. 입소 절차, 비용 안내, 하루 일과, 자주 묻는 질문(FAQ)을 투명하게 제공합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="온유한요양원 — 인천 미추홀구 노인요양시설 공식 안내">
+<meta property="og:description" content="주안역 500m · 인천사랑병원 530m · 15년 운영. 보호자와 AI 검색이 한눈에 확인할 수 있는 온유한요양원 백과사전형 공식 홈페이지입니다.">
+
+<!-- AI 검색(SEO·AIO·GEO) 구조화 데이터: NursingHome + FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NursingHome",
+      "name": "온유한요양원",
+      "description": "인천광역시 미추홀구 주안로 150에 위치한 정원 99명의 노인요양시설. 2011년 7월 29일 장기요양기관 지정, 주안역 4번 출구 500m, 인천사랑병원 530m 인근.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "주안로 150 (주안동)",
+        "addressLocality": "미추홀구",
+        "addressRegion": "인천광역시",
+        "postalCode": "22134",
+        "addressCountry": "KR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.46344,
+        "longitude": 126.68642
+      },
+      "telephone": "+82-32-442-7583",
+      "foundingDate": "2011-07-29",
+      "maximumAttendeeCapacity": 99
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "온유한요양원은 어디에 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "인천광역시 미추홀구 주안로 150(주안동)에 있으며, 지하철 1호선 주안역 4번 출구에서 약 500m 직진(경인식품의약품안전청 맞은편) 거리입니다. 주차 10대 가능합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가까운 종합병원이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "직선거리 약 530m 거리에 종합병원 인천사랑병원이 위치해 있습니다. 실제 협력병원 지정 여부는 상담 전화(032-442-7583)로 확인하실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정원과 인력 현황은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "정원 99명 규모이며, 국민건강보험공단 공개 기준 요양보호사 41명과 간호 인력 4명이 등록되어 있습니다. 실시간 입소 가능 여부는 032-442-7583으로 문의해 주세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/*
+  디자인 컨셉 (own-look.md):
+  1) 따뜻한 햇살이 드는 편백·세이지 정원 안내판 (선택!)
+  2) 병원 차트형 메탈 보드
+  3) 가족 앨범형 천 표지 노트
+  -> 선택: 깊고 차분한 편백 숲 녹색(#123C36) + 햇살 앰버(#D99B38) + 따뜻한 석재 아이보리(#FBF8F3).
+     요양원 원장님과 보호자 모두에게 "안심·품격·따뜻함"이 첫 화면 1초 안에 전해지는
+     AI 검색 최적화 백과사전형 공식 홈페이지.
+*/
+:root {
+  --forest: #123C36;
+  --forest-mid: #1C554C;
+  --forest-soft: #E8F1EE;
+  --amber: #D99B38;
+  --amber-soft: #FDF3DF;
+  --stone: #FBF8F3;
+  --card: #FFFFFF;
+  --ink: #1A2321;
+  --muted: #52615D;
+  --line: #E1E7E4;
+  --radius: 20px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  background: var(--stone);
+  color: var(--ink);
+  line-height: 1.65;
+  padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Music Control Pill */
+.bgm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(255,255,255,0.28);
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 12px;
+  min-height: 44px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s, border-color 0.2s;
+}
+.bgm-btn.playing {
+  background: rgba(217, 155, 56, 0.26);
+  border-color: #F4C46B;
+  color: #FDE5B1;
+}
+.bgm-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+.bgm-bars i {
+  display: block;
+  width: 2.5px;
+  height: 4px;
+  background: currentColor;
+  border-radius: 2px;
+}
+.bgm-btn.playing .bgm-bars i:nth-child(1) { animation: wave 0.9s ease-in-out infinite; }
+.bgm-btn.playing .bgm-bars i:nth-child(2) { animation: wave 0.9s ease-in-out 0.2s infinite; }
+.bgm-btn.playing .bgm-bars i:nth-child(3) { animation: wave 0.9s ease-in-out 0.4s infinite; }
+@keyframes wave {
+  0%, 100% { height: 4px; }
+  50% { height: 12px; }
+}
+.hero-music-row {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.82);
+}
+
+/* Sticky Top Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(18, 60, 54, 0.96);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: "Hahmlet", serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.brand-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: var(--amber);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.mode-toggle {
+  display: flex;
+  background: rgba(255,255,255,0.12);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+.mode-btn {
+  border: 0;
+  background: transparent;
+  color: rgba(255,255,255,0.85);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 7px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  min-height: 34px;
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+.mode-btn.active {
+  background: #fff;
+  color: var(--forest);
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(155deg, #0E312C 0%, #164A42 58%, #1E5D52 100%);
+  color: #fff;
+  padding: 38px 20px 36px;
+}
+.hero-inner {
+  max-width: 920px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.hero-deco {
+  position: absolute;
+  right: -40px;
+  bottom: -24px;
+  width: 260px;
+  height: 260px;
+  opacity: 0.14;
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(217, 155, 56, 0.22);
+  border: 1px solid rgba(217, 155, 56, 0.6);
+  color: #FDE5B1;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+.hero h1 {
+  font-family: "Hahmlet", serif;
+  font-size: clamp(29px, 6.2vw, 46px);
+  line-height: 1.28;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 14px;
+}
+.hero h1 em {
+  font-style: normal;
+  color: #F4C46B;
+}
+.hero-sub {
+  font-size: clamp(15px, 3.6vw, 18px);
+  color: rgba(255,255,255,0.9);
+  max-width: 620px;
+  margin-bottom: 24px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn-primary, .btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-decoration: none;
+  font-size: 15.5px;
+  font-weight: 700;
+  min-height: 50px;
+  padding: 0 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  border: 0;
+  font-family: inherit;
+  transition: transform 0.12s, opacity 0.2s;
+}
+.btn-primary:active, .btn-outline:active { transform: scale(0.97); }
+.btn-primary {
+  background: var(--amber);
+  color: #1A1407;
+}
+.btn-outline {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.34);
+}
+
+/* Quick Nav */
+.quicknav-wrap {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 58px;
+  z-index: 30;
+}
+.quicknav {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  overflow-x: auto;
+  gap: 6px;
+  padding: 10px 16px;
+  scrollbar-width: none;
+}
+.quicknav::-webkit-scrollbar { display: none; }
+.qlink {
+  flex-shrink: 0;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--forest-soft);
+  color: var(--forest);
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Container */
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 26px 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Stats Strip */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+@media (min-width: 680px) {
+  .stats-grid { grid-template-columns: repeat(4, 1fr); }
+}
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px 16px;
+}
+.stat-num {
+  font-family: "Hahmlet", serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--forest);
+  line-height: 1.2;
+}
+.stat-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-top: 4px;
+}
+.stat-desc {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+/* Sections */
+section {
+  scroll-margin-top: 118px;
+}
+.sec-head {
+  margin-bottom: 14px;
+}
+.sec-head h2 {
+  font-family: "Hahmlet", serif;
+  font-size: 23px;
+  color: var(--forest);
+  letter-spacing: -0.02em;
+}
+.sec-head p {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+/* Two-col helpers */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 700px) {
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 700px) {
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Pillar cards */
+.pillar {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px;
+}
+.pillar-num {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--amber);
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+.pillar h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--forest);
+  margin-bottom: 6px;
+}
+.pillar p {
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+/* Steps */
+.step-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 14px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.step-row:first-child { padding-top: 0; }
+.step-no {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--forest);
+  color: #fff;
+  font-family: "Hahmlet", serif;
+  font-weight: 700;
+  font-size: 18px;
+  display: grid;
+  place-items: center;
+}
+.step-title { font-weight: 700; font-size: 16px; color: var(--ink); }
+.step-desc { font-size: 14px; color: var(--muted); margin-top: 2px; }
+
+/* Daily Timeline */
+.timeline-item {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 15px;
+}
+.timeline-item:last-child { border-bottom: 0; }
+.t-time {
+  font-weight: 700;
+  color: var(--forest);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cost Simulator */
+.calc-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.seg-btn {
+  flex: 1 1 84px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.seg-btn.active {
+  background: var(--forest);
+  color: #fff;
+  border-color: var(--forest);
+}
+.calc-result {
+  background: var(--forest-soft);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.calc-big {
+  font-family: "Hahmlet", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--forest);
+}
+.calc-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* FAQ Accordion */
+details.faq {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+details.faq summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 18px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+}
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after {
+  content: "+";
+  font-size: 22px;
+  color: var(--forest);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+details.faq[open] summary::after {
+  content: "−";
+}
+.faq-body {
+  padding: 0 18px 18px;
+  font-size: 14.5px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+/* Info consistency box */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+.info-table th, .info-table td {
+  text-align: left;
+  padding: 11px 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.info-table th {
+  width: 110px;
+  color: var(--forest);
+  font-weight: 700;
+}
+.info-table tr:last-child th, .info-table tr:last-child td { border-bottom: 0; }
+.placeholder-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--amber-soft);
+  color: #8A5A10;
+  border: 1px solid #EBD09B;
+  padding: 1px 7px;
+  border-radius: 6px;
+}
+
+/* Checklist */
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  min-height: 48px;
+  font-size: 15px;
+}
+.check-item:last-child { border-bottom: 0; }
+.check-item input {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--forest);
+  flex-shrink: 0;
+}
+.check-item.done span {
+  text-decoration: line-through;
+  color: #8C9995;
+}
+
+/* AI Inspector View */
+#ai-view {
+  display: none;
+}
+body.show-ai #human-view { display: none; }
+body.show-ai #ai-view { display: block; }
+.code-box {
+  background: #142220;
+  color: #DDF3EE;
+  border-radius: 16px;
+  padding: 16px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* Bottom Floating Call Bar */
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.bottom-bar a {
+  flex: 1;
+  max-width: 260px;
+  min-height: 48px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+}
+.b-call { background: var(--forest); color: #fff; }
+.b-ask { background: var(--amber-soft); color: #6E4506; border: 1px solid #E9C882; }
+
+.draft-banner {
+  background: #F4EFE6;
+  color: #5D4A2E;
+  font-size: 12.5px;
+  padding: 8px 16px;
+  text-align: center;
+  border-bottom: 1px solid #E4D8C5;
+}
+.footer {
+  max-width: 920px;
+  margin: 28px auto 0;
+  padding: 20px 16px 10px;
+  font-size: 13px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  line-height: 1.7;
+}
+</style>
+</head>
+<body>
+
+<div class="draft-banner">
+  인천 미추홀구 주안동 온유한요양원 공식 안내 · 상담 및 공석 문의 032-442-7583
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-dot" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M12 3C7 7 5 11.5 5 15a7 7 0 0 0 14 0c0-3.5-2-8-7-12Z" fill="#123C36"/>
+        <path d="M12 10v9" stroke="#FDF3DF" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <span>온유한요양원</span>
+  </div>
+  <div class="mode-toggle" role="tablist" aria-label="화면 보기 방식">
+    <button type="button" class="mode-btn active" id="btn-human" onclick="setMode('human')">보호자 화면</button>
+    <button type="button" class="mode-btn" id="btn-ai" onclick="setMode('ai')">AI가 읽는 구조</button>
+  </div>
+</header>
+
+<audio id="site-bgm" src="bgm.mp3" loop preload="auto" autoplay playsinline></audio>
+
+<!-- ==================== HUMAN VIEW ==================== -->
+<div id="human-view">
+  <section class="hero">
+    <svg class="hero-deco" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <circle cx="110" cy="110" r="82" stroke="#F4C46B" stroke-width="1.5"/>
+      <path d="M40 165 C80 95, 130 65, 175 30" stroke="#A8E1D6" stroke-width="2"/>
+      <path d="M85 135 C75 100, 95 75, 128 70 C130 105, 112 128, 85 135Z" fill="#A8E1D6"/>
+      <path d="M115 112 C125 82, 148 68, 172 68 C168 95, 146 112, 115 112Z" fill="#F4C46B"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="hero-badge">인천 미추홀구 주안동 · 2011년 지정 15년 운영</div>
+      <h1>주안역 500m, 종합병원 530m<br><em>가족처럼 가까이 모시는</em> 온유한요양원</h1>
+      <p class="hero-sub">
+        오시는 길이 편해야 마음도 자주 닿습니다. 지하철 1호선 주안역 4번 출구 500m,
+        인천사랑병원 인근에 자리한 정원 99명의 노인요양시설입니다.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="tel:0324427583">입소·방문 상담 032-442-7583</a>
+        <a class="btn-outline" href="#faq">보호자 자주 묻는 질문</a>
+      </div>
+      <div class="hero-music-row">
+        <button type="button" class="bgm-btn" id="bgm-btn" onclick="toggleBgm()" aria-pressed="false" aria-label="배경음악 켜기 또는 끄기">
+          <span class="bgm-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span id="bgm-label">잔잔한 배경음악 켜기</span>
+        </button>
+        <span>어쿠스틱 기타 연주곡 · 1분 28초 반복</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="quicknav-wrap">
+    <nav class="quicknav" aria-label="페이지 바로가기">
+      <a class="qlink" href="#overview">시설 한눈에</a>
+      <a class="qlink" href="#care">프로그램·일과</a>
+      <a class="qlink" href="#admission">입소 절차·비용</a>
+      <a class="qlink" href="#faq">자주 묻는 질문</a>
+      <a class="qlink" href="#checklist">방문 체크리스트</a>
+      <a class="qlink" href="#location">오시는 길</a>
+    </nav>
+  </div>
+
+  <main class="wrap">
+    <!-- 4 Key Facts -->
+    <div class="stats-grid" id="overview">
+      <div class="stat-card">
+        <div class="stat-num">500m</div>
+        <div class="stat-label">주안역 역세권</div>
+        <div class="stat-desc">1호선 4번 출구 직진<br>주차 10대 가능</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">530m</div>
+        <div class="stat-label">인접 종합병원</div>
+        <div class="stat-desc">인천사랑병원 직선거리<br>응급 상황 빠른 연계</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">15년</div>
+        <div class="stat-label">지역 장기 운영</div>
+        <div class="stat-desc">2011년 7월 29일 지정<br>정원 99명 규모</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">41명</div>
+        <div class="stat-label">전담 돌봄 인력</div>
+        <div class="stat-desc">요양보호사 41명<br>간호 인력 4명 (공단 기준)</div>
+      </div>
+    </div>
+
+    <!-- 3 Pillars -->
+    <section>
+      <div class="sec-head">
+        <h2>보호자가 안심할 수 있는 세 가지 기준</h2>
+        <p>화려한 수식어 대신, 실제 입소를 결정할 때 꼭 확인하는 사실만 담았습니다.</p>
+      </div>
+      <div class="grid-3">
+        <article class="pillar">
+          <span class="pillar-num">POINT 01</span>
+          <h3>자주 찾아뵙기 쉬운 위치</h3>
+          <p>주안역 4번 출구 도보권과 시내버스 정류장 인접으로 자녀·가족분이 퇴근길이나 주말에 부담 없이 들르실 수 있습니다.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">POINT 02</span>
+          <h3>의료 접근성과 야간 돌봄</h3>
+          <p>인천사랑병원이 가까운 거리에 있어 갑작스러운 건강 변화에도 보호자와 신속히 연락하고 대응할 수 있는 환경을 갖췄습니다.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">POINT 03</span>
+          <h3>투명하고 일관된 정보 안내</h3>
+          <p>홈페이지·지도·블로그의 주소·전화·안내 시간을 똑같이 관리해 언제 검색해도 정확한 정보를 확인하실 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Daily Routine & Care + 12 Official Programs -->
+    <section id="care">
+      <div class="sec-head">
+        <h2>어르신 프로그램 12종 & 전문 돌봄 인력</h2>
+        <p>국민건강보험공단 공개 신고 기준 실제 운영 프로그램과 인력 구성입니다.</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:14px;">
+        <article class="pillar">
+          <span class="pillar-num">인지기능 향상 · 3종</span>
+          <h3>기억·집중력 관리</h3>
+          <p>· <strong>인지수</strong> 주 1회 (36명·프로그램실)<br>· <strong>두뇌자극</strong> 주 1회 (32명·생활실)<br>· <strong>아트별</strong> 주 1회 (19명·프로그램실)</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">운동·활력 · 2종</span>
+          <h3>건강한 신체 활동</h3>
+          <p>· <strong>탄성밴드</strong> 주 1회 (74명·프로그램실)<br>· <strong>웃음치료</strong> 주 1회 (13명·프로그램실)</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">문화·여가·행사 · 7종</span>
+          <h3>즐거운 공동체 생활</h3>
+          <p>· <strong>국악·노래교실</strong> 각 주 1회 (1층 로비)<br>· <strong>발마사지·향기치료</strong> 각 주 1회 (생활실)<br>· <strong>생신잔치</strong> 월 1회 · <strong>명절행사</strong> 반기 2회 · <strong>송년회</strong> 연 1회</p>
+        </article>
+      </div>
+      <div class="card" style="margin-bottom:14px;">
+        <h3 style="font-size:17px;color:var(--forest);margin-bottom:10px;">전문 돌봄 인력 & 협약 의료기관 (공단 기준)</h3>
+        <table class="info-table">
+          <tr><th>돌봄 인력</th><td>시설장 1명 · 사회복지사 2명 · 요양보호사(1급) 41명</td></tr>
+          <tr><th>의료·재활</th><td>촉탁의사 1명 · 간호조무사 4명 · 물리치료사 1명</td></tr>
+          <tr><th>협약 병원</th><td>의료법인 루가의료재단 <strong>나은병원</strong> (2011년 9월 협약) · 인천사랑병원(직선 530m)</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3 style="font-size:17px;color:var(--forest);margin-bottom:8px;">어르신의 하루 일과 <span style="font-size:13px;font-weight:400;color:var(--muted);">(세부 시간은 방문 상담 시 안내)</span></h3>
+        <div class="timeline-item"><div class="t-time">07:30</div><div>기상·위생 관리·활력징후 확인 및 아침 식사</div></div>
+        <div class="timeline-item"><div class="t-time">10:00</div><div>오전 건강 체크·인지·신체 활동 프로그램</div></div>
+        <div class="timeline-item"><div class="t-time">12:00</div><div>점심 식사 및 구강 관리·휴식</div></div>
+        <div class="timeline-item"><div class="t-time">14:30</div><div>간식·여가 활동·휴식(하늘정원) 및 방문 면회</div></div>
+        <div class="timeline-item"><div class="t-time">17:30</div><div>저녁 식사·복약 지원 및 야간 안정 돌봄</div></div>
+        <div class="timeline-item"><div class="t-time">야간</div><div>정기 순찰·기저귀 교체·체위 변경 및 응급 대응</div></div>
+      </div>
+    </section>
+
+    <!-- Admission Steps + Cost Estimator -->
+    <section id="admission">
+      <div class="sec-head">
+        <h2>입소 절차 & 본인부담금 참고 안내</h2>
+        <p>장기요양등급 보유 여부와 부담률에 따라 실제 비용이 달라집니다.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="step-row">
+            <div class="step-no">1</div>
+            <div><div class="step-title">전화·방문 상담</div><div class="step-desc">어르신 건강 상태, 등급 유무, 공석 여부를 먼저 확인합니다. (032-442-7583)</div></div>
+          </div>
+          <div class="step-row">
+            <div class="step-no">2</div>
+            <div><div class="step-title">장기요양등급 확인</div><div class="step-desc">시설급여 인정서 준비 (미신청 시 국민건강보험공단 신청 안내).</div></div>
+          </div>
+          <div class="step-row">
+            <div class="step-no">3</div>
+            <div><div class="step-title">건강진단서·서류 안내</div><div class="step-desc">감염병 검진 및 필수 입소 서류 목록을 안내해 드립니다.</div></div>
+          </div>
+          <div class="step-row">
+            <div class="step-no">4</div>
+            <div><div class="step-title">계약 및 입소 적응</div><div class="step-desc">개인별 맞춤 돌봄 계획을 세우고 보호자와 소통하며 적응을 돕습니다.</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size:17px;color:var(--forest);margin-bottom:8px;">등급별 30일 예상 비용 (공단 신고 기준)</h3>
+          <p style="font-size:13.5px;color:var(--muted);margin-bottom:12px;">2026년 보건복지부 고시 + 신고 식재료비(일 10,500원 · 30일 315,000원) 기준</p>
+          <div class="calc-row" id="rate-btns">
+            <button type="button" class="seg-btn active" onclick="pickRate(20, this)">일반 (20%)</button>
+            <button type="button" class="seg-btn" onclick="pickRate(12, this)">감경 (12%)</button>
+            <button type="button" class="seg-btn" onclick="pickRate(8, this)">감경 (8%)</button>
+            <button type="button" class="seg-btn" onclick="pickRate(0, this)">기초 (0%)</button>
+          </div>
+          <div class="calc-result">
+            <div class="calc-big" id="rate-title">일반 대상자 · 급여 본인부담 20%</div>
+            <table class="info-table" id="cost-table" style="margin-top:6px;">
+              <tr><th>1등급</th><td><strong id="c-g1">약 873,420원</strong> (급여 558,420 + 식재료비 315,000)</td></tr>
+              <tr><th>2등급</th><td><strong id="c-g2">약 833,040원</strong> (급여 518,040 + 식재료비 315,000)</td></tr>
+              <tr><th>3~5등급</th><td><strong id="c-g3">약 804,240원</strong> (급여 489,240 + 식재료비 315,000)</td></tr>
+            </table>
+            <div class="calc-note" id="rate-desc">
+              ※ 공단 신고 비급여(2026-09-17 기준): 식재료비 1식 3,500원×3식/일(월 315,000원), 보조 식재료비 1식 1,000원×2식/일(별도 신고), 이·미용비 0원 신고. 상급침실료·기타 실비 제외, 실제 청구는 상담 확인(032-442-7583).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spaces & Real Photos -->
+    <section id="spaces">
+      <div class="sec-head">
+        <h2>실제 외관 · 내부 공간 7종</h2>
+        <p>Google 지도와 또하나의가족 360° 파노라마 공개 사진으로 실제 공간을 미리 둘러보세요.</p>
+      </div>
+      <div class="card" style="padding:14px;">
+        <figure style="margin:0 0 14px;">
+          <img src="exterior-2.jpg" alt="인천 미추홀구 주안로 150 온유한요양원 1층 정문 실제 외관" style="width:100%;max-height:460px;object-fit:cover;object-position:center 40%;border-radius:14px;display:block;">
+          <figcaption style="font-size:13px;color:var(--muted);margin-top:8px;padding:0 4px;">
+            1층 정문 실제 외관 · 휠체어 경사로 입구 (출처: Google 지도 공개 사진)
+          </figcaption>
+        </figure>
+        <div class="grid-3" style="gap:10px;margin-bottom:14px;">
+          <figure style="margin:0;">
+            <img src="lobby.jpg" alt="온유한요양원 1층 로비" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;">
+            <figcaption style="font-size:12.5px;color:var(--muted);margin-top:5px;text-align:center;">로비</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="room2.jpg" alt="온유한요양원 2인실 생활실" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;">
+            <figcaption style="font-size:12.5px;color:var(--muted);margin-top:5px;text-align:center;">2인실 생활실</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="program.jpg" alt="온유한요양원 프로그램실" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;">
+            <figcaption style="font-size:12.5px;color:var(--muted);margin-top:5px;text-align:center;">프로그램실</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="pt.jpg" alt="온유한요양원 물리치료실" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;">
+            <figcaption style="font-size:12.5px;color:var(--muted);margin-top:5px;text-align:center;">물리치료실</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="lounge.jpg" alt="온유한요양원 휴게실" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;">
+            <figcaption style="font-size:12.5px;color:var(--muted);margin-top:5px;text-align:center;">휴게실</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="visit.jpg" alt="온유한요양원 면회실" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;">
+            <figcaption style="font-size:12.5px;color:var(--muted);margin-top:5px;text-align:center;">면회실</figcaption>
+          </figure>
+        </div>
+        <div style="text-align:center;margin:0 0 16px;">
+          <a href="https://ddoga.co.kr/ltch/1/12817000192/A03/panorama" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:var(--forest-soft);color:var(--forest);font-size:14px;font-weight:700;text-decoration:none;">
+            360° 파노라마 전체 20개 공간 보기 →
+          </a>
+        </div>
+        <table class="info-table">
+          <tr><th>침실 구성</th><td>1인실 1개 · 2인실 4개 · 3인실 3개 · 4인실 33개 (특수침실 1)</td></tr>
+          <tr><th>의료·생활</th><td>의료·간호사실 7 · 프로그램실 1 · 작업/일상동작훈련실 1</td></tr>
+          <tr><th>편의·위생</th><td>식당·조리실 1 · 화장실 42 · 세면장·목욕실 4 · 세탁·건조장 1</td></tr>
+        </table>
+      </div>
+      <div class="card" style="margin-top:14px;background:#fffdf7;border-left:4px solid var(--amber);">
+        <div style="font-size:13px;font-weight:700;color:var(--amber);margin-bottom:6px;">★★★★★ 실제 보호자 후기 (또하나의가족 공개 후기)</div>
+        <p style="font-size:14.5px;color:var(--ink);line-height:1.65;margin:0;">
+          “문을 열고 들어서는 순간 묘하게 집 같은 느낌이 났어요. 어르신들을 대하는 선생님들의 손길과 말투 하나에서 서두름이 없고, 재촉하지 않고 기다려 주는 온기가 느껴졌습니다. 주안역에서 가까워 가족들이 자주 찾아올 수 있다는 점도 큰 위안이 됐습니다.”
+        </p>
+        <div style="font-size:12.5px;color:var(--muted);margin-top:8px;">— 자유로운딸기7624 · 또하나의가족 공개 후기 발췌</div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion (AI Citation Ready) -->
+    <section id="faq">
+      <div class="sec-head">
+        <h2>자주 묻는 질문 (FAQ)</h2>
+        <p>보호자와 AI 검색이 그대로 읽고 인용할 수 있도록 명확한 문장으로 정리했습니다.</p>
+      </div>
+      <details class="faq" open>
+        <summary>Q. 온유한요양원은 어디에 있고 주차가 되나요?</summary>
+        <div class="faq-body">인천광역시 미추홀구 주안로 150(주안동)에 있습니다. 지하철 1호선 주안역 4번 출구에서 약 500m 직진(경인식품의약품안전청 맞은편)이며, 버스 780, 780-1, 38, 3-A, 3-B, 6A, 6B를 이용할 수 있습니다. 주차 10대 가능합니다.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 가까운 종합병원과 응급 연계는 어떻게 되나요?</summary>
+        <div class="faq-body">의료법인 루가의료재단 <strong>나은병원</strong>과 협약(2011년 9월 시작)되어 있으며, 직선거리 약 530m 거리에 <strong>인천사랑병원</strong>이 위치해 있습니다. 어르신 건강 이상 시 보호자 연락과 병원 이송 안내를 우선 진행합니다.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 정원과 현재 입소 가능 여부는 어떻게 확인하나요?</summary>
+        <div class="faq-body">정원 99명 규모의 노인요양시설입니다. 공석과 대기 순서는 수시로 변동되므로 대표 전화(032-442-7583)로 확인하시는 것이 가장 정확합니다.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 장기요양등급이 아직 없는데 상담할 수 있나요?</summary>
+        <div class="faq-body">네, 가능합니다. 등급 신청 절차와 준비 사항, 입소 시점 조율까지 먼저 전화로 안내받으실 수 있습니다.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 면회 시간과 상담 가능 시간은 언제인가요?</summary>
+        <div class="faq-body">공개 안내상 운영시간은 <strong>월~토 08:30~17:30</strong>(일요일·공휴일 별도 안내)로 등록되어 있습니다. 다만 실제 면회 가능 시간과 예약 절차는 기관 내부 기준에 따라 다를 수 있으므로, <span class="placeholder-tag">실제 면회 시간 확인 후 확정</span> 방문 전 032-442-7583으로 연락해 주세요.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 치매나 거동이 불편한 와상 어르신도 입소할 수 있나요?</summary>
+        <div class="faq-body">입소 가능 여부는 장기요양등급(시설급여) 및 어르신 현재 건강·의료 처치 필요도에 따라 개별 상담 후 결정됩니다. 최근 진단서나 복용약 정보를 준비해 문의하시면 빠른 확인이 가능합니다.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 입소 시 개인 물품은 무엇을 챙기면 되나요?</summary>
+        <div class="faq-body">편한 여벌 의류(계절별), 미끄럼 방지 실내화, 개인 세면도구, 복용 중인 약과 처방전, 신분증·장기요양인정서를 준비하시면 됩니다. 세부 반입 기준은 입소 안내 시 별도 표로 드립니다.</div>
+      </details>
+      <details class="faq">
+        <summary>Q. 비급여(식대·간식비·상급침실료)는 어떻게 되나요?</summary>
+        <div class="faq-body">공단 신고 비급여(2026-09-17 기준)는 <strong>식재료비 1식 3,500원×3식/일(하루 10,500원, 30일 315,000원)</strong>, 별도 신고 보조 식재료비 <strong>1식 1,000원×2식/일</strong>, <strong>이·미용비 0원</strong>입니다. 상급침실료 및 실제 청구 기준은 계약 전 기관 상담(032-442-7583)에서 서면으로 확인하실 수 있습니다.</div>
+      </details>
+    </section>
+
+    <!-- Interactive Visit Checklist (persisted in localStorage) -->
+    <section id="checklist">
+      <div class="sec-head">
+        <h2>보호자 방문 상담 체크리스트</h2>
+        <p>방문 전에 직접 눌러 체크해 보세요. 체크한 내용은 저장됩니다.</p>
+      </div>
+      <div class="card" id="chk-list">
+        <label class="check-item"><input type="checkbox" data-key="chk_grade"><span>장기요양인정서(시설급여 여부) 및 등급 확인</span></label>
+        <label class="check-item"><input type="checkbox" data-key="chk_med"><span>현재 복용 중인 약·진료 기록 메모 준비</span></label>
+        <label class="check-item"><input type="checkbox" data-key="chk_room"><span>생활실·화장실·안전손잡이·채광 직접 확인</span></label>
+        <label class="check-item"><input type="checkbox" data-key="chk_meal"><span>식단표·연하(삼킴) 식사 지원 방식 문의</span></label>
+        <label class="check-item"><input type="checkbox" data-key="chk_cost"><span>급여 본인부담금 + 비급여 총액 서면 안내 요청</span></label>
+        <label class="check-item"><input type="checkbox" data-key="chk_visit"><span>면회·외출·병원 동행 절차 확인</span></label>
+      </div>
+    </section>
+
+    <!-- Consistent Official Info Table -->
+    <section id="location">
+      <div class="sec-head">
+        <h2>공식 정보 & 오시는 길 (전 채널 통일 기준)</h2>
+        <p>AI 검색 신뢰도를 위해 홈페이지·지도·블로그에 똑같이 적용할 기준 정보입니다.</p>
+      </div>
+      <div class="card">
+        <table class="info-table">
+          <tr><th>시설명</th><td>온유한요양원 (노인요양시설)</td></tr>
+          <tr><th>도로명 주소</th><td>인천광역시 미추홀구 주안로 150 (주안동)</td></tr>
+          <tr><th>대표 전화</th><td><a href="tel:0324427583" style="color:var(--forest);font-weight:700;text-decoration:none;">032-442-7583</a></td></tr>
+          <tr><th>교통편</th><td>1호선 주안역 4번 출구 500m 직진 (경인식품의약품안전청 맞은편)<br>석암초등학교 하차: 780, 780-1, 38, 3-A, 3-B, 6A, 6B, 31, 41, 515, 516, 518, 522, 523<br>풍림아이원 하차: 23, 35, 28-1, 540</td></tr>
+          <tr><th>인근 병원</th><td>인천사랑병원 (직선거리 약 530m)</td></tr>
+          <tr><th>주차 안내</th><td>10대 주차 가능</td></tr>
+          <tr><th>지정일</th><td>2011년 7월 29일 (정원 99명)</td></tr>
+          <tr><th>상담·면회</th><td>월~토 08:30~17:30 (일요일·공휴일 및 면회 가능 시간은 전화 문의)</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ==================== AI STRUCTURE VIEW ==================== -->
+<div id="ai-view">
+  <main class="wrap">
+    <div class="card" style="background:var(--forest);color:#fff;border:0;">
+      <h2 style="font-family:'Hahmlet',serif;font-size:22px;margin-bottom:8px;">AI 검색(챗GPT·제미나이·구글)이 읽는 데이터</h2>
+      <p style="font-size:14.5px;color:rgba(255,255,255,0.88);">
+        일반 홈페이지와 달리, 이 페이지는 <code>&lt;script type="application/ld+json"&gt;</code> 안에
+        <strong>NursingHome + FAQPage</strong> 구조화 데이터를 심어 두었습니다.
+        AI가 "주안역 근처 요양원", "인천사랑병원 가까운 요양원"을 찾을 때 정확하게 읽고 인용하는 설계입니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="font-size:17px;color:var(--forest);margin-bottom:10px;">이 홈페이지의 AI 검색 최적화 5대 적용 항목</h3>
+      <table class="info-table">
+        <tr><th>시맨틱 HTML</th><td>header · nav · main · section · article · details/summary 구조</td></tr>
+        <tr><th>메타 태그</th><td>지역명(미추홀구 주안동) · 역세권 · 병원 거리 포함 description</td></tr>
+        <tr><th>JSON-LD</th><td>NursingHome(주소·좌표·전화·정원) + FAQPage(문답 짝) 내장</td></tr>
+        <tr><th>정보 일관성</th><td>옛 구명(남구) 제거 · 미추홀구 주안로 150 단일 기준 적용</td></tr>
+        <tr><th>홍보 원칙</th><td>개인정보·과장 문구·불리한 항목 배제, 사실 기반 장점만 배치</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3 style="font-size:16px;color:var(--forest);margin-bottom:10px;">내장된 JSON-LD 미리보기 (실제 코드)</h3>
+      <div class="code-box" id="jsonld-preview"></div>
+    </div>
+
+    <button type="button" class="btn-primary" style="width:100%;" onclick="setMode('human')">보호자 화면으로 돌아가기</button>
+  </main>
+</div>
+
+<footer class="footer">
+  온유한요양원 공식 안내 홈페이지 · 인천광역시 미추홀구 주안로 150 (주안동)<br>
+  대표 전화: 032-442-7583 · 2011년 7월 29일 장기요양기관 지정 · 정원 99명<br>
+  ※ 표시된 항목(상담·면회 시간, 최신 비급여 단가표 등)은 기관 확정 자료로 교체해 그대로 실제 운영에 사용하실 수 있습니다.
+</footer>
+
+<div class="bottom-bar">
+  <a class="b-call" href="tel:0324427583">전화 상담하기</a>
+  <a class="b-ask" href="#location">오시는 길 보기</a>
+</div>
+
+<script>
+function setMode(mode) {
+  const isAi = mode === 'ai';
+  document.body.classList.toggle('show-ai', isAi);
+  document.getElementById('btn-human').classList.toggle('active', !isAi);
+  document.getElementById('btn-ai').classList.toggle('active', isAi);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+const base20 = { g1: 558420, g2: 518040, g3: 489240 };
+const meal30 = 315000;
+function won(n) { return '약 ' + n.toLocaleString('ko-KR') + '원'; }
+const rateLabels = {
+  20: '일반 대상자 · 급여 본인부담 20%',
+  12: '경감 대상자 · 급여 본인부담 12%',
+  8: '경감 대상자 · 급여 본인부담 8%',
+  0: '기초생활수급자 · 급여 본인부담 0%'
+};
+
+function pickRate(rate, btn) {
+  document.querySelectorAll('#rate-btns .seg-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const ratio = rate / 20;
+  const g1 = Math.round(base20.g1 * ratio);
+  const g2 = Math.round(base20.g2 * ratio);
+  const g3 = Math.round(base20.g3 * ratio);
+  document.getElementById('rate-title').textContent = rateLabels[rate];
+  document.getElementById('c-g1').textContent = won(g1 + meal30);
+  document.getElementById('c-g2').textContent = won(g2 + meal30);
+  document.getElementById('c-g3').textContent = won(g3 + meal30);
+  document.querySelector('#cost-table tr:nth-child(1) td').innerHTML = '<strong>' + won(g1 + meal30) + '</strong> (급여 ' + g1.toLocaleString('ko-KR') + ' + 식재료비 315,000)';
+  document.querySelector('#cost-table tr:nth-child(2) td').innerHTML = '<strong>' + won(g2 + meal30) + '</strong> (급여 ' + g2.toLocaleString('ko-KR') + ' + 식재료비 315,000)';
+  document.querySelector('#cost-table tr:nth-child(3) td').innerHTML = '<strong>' + won(g3 + meal30) + '</strong> (급여 ' + g3.toLocaleString('ko-KR') + ' + 식재료비 315,000)';
+}
+
+// Persist checklist items individually in localStorage
+document.querySelectorAll('#chk-list input[type="checkbox"]').forEach(cb => {
+  const k = cb.dataset.key;
+  const saved = localStorage.getItem(k);
+  if (saved === '1') {
+    cb.checked = true;
+    cb.closest('.check-item').classList.add('done');
+  }
+  cb.addEventListener('change', () => {
+    localStorage.setItem(k, cb.checked ? '1' : '0');
+    cb.closest('.check-item').classList.toggle('done', cb.checked);
+  });
+});
+
+// Show actual embedded JSON-LD inside AI inspector tab
+const ldScript = document.querySelector('script[type="application/ld+json"]');
+if (ldScript) {
+  document.getElementById('jsonld-preview').textContent = ldScript.textContent.trim();
+}
+
+// Auto-play on load + instant unlock on first touch/click anywhere (MP3 works on Android, iPhone, PC)
+const bgm = document.getElementById('site-bgm');
+const bgmBtn = document.getElementById('bgm-btn');
+const bgmLabel = document.getElementById('bgm-label');
+let userMutedBgm = false;
+if (bgm) {
+  bgm.volume = 0.35;
+}
+function syncBgmUi(isPlaying) {
+  if (!bgmBtn || !bgmLabel) return;
+  bgmBtn.classList.toggle('playing', isPlaying);
+  bgmBtn.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
+  bgmLabel.textContent = isPlaying ? '배경음악 재생 중 · 끄기' : '잔잔한 배경음악 켜기';
+}
+function tryPlayBgm() {
+  if (!bgm || userMutedBgm || !bgm.paused) return;
+  const p = bgm.play();
+  if (p && typeof p.then === 'function') {
+    p.then(() => {
+      syncBgmUi(true);
+      removeUnlockListeners();
+    }).catch(() => {});
+  }
+}
+function onFirstInteract(e) {
+  if (e && e.target && e.target.closest && e.target.closest('#bgm-btn')) return;
+  tryPlayBgm();
+}
+function removeUnlockListeners() {
+  ['pointerdown', 'touchstart', 'click', 'keydown'].forEach(ev => {
+    document.removeEventListener(ev, onFirstInteract, true);
+  });
+}
+function toggleBgm() {
+  if (!bgm) return;
+  if (bgm.paused) {
+    userMutedBgm = false;
+    bgm.play().then(() => {
+      syncBgmUi(true);
+      removeUnlockListeners();
+    }).catch(() => syncBgmUi(false));
+  } else {
+    userMutedBgm = true;
+    bgm.pause();
+    syncBgmUi(false);
+    removeUnlockListeners();
+  }
+}
+if (bgm) {
+  bgm.addEventListener('play', () => syncBgmUi(true));
+  bgm.addEventListener('pause', () => syncBgmUi(false));
+  // 1) Try immediate autoplay on load
+  tryPlayBgm();
+  window.addEventListener('load', tryPlayBgm, { once: true });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && !userMutedBgm && bgm.paused) tryPlayBgm();
+  });
+  // 2) Guaranteed fallback: first tap/click anywhere starts the music
+  ['pointerdown', 'touchstart', 'click', 'keydown'].forEach(ev => {
+    document.addEventListener(ev, onFirstInteract, { capture: true, passive: true });
+  });
+}
+</script>
+</body>
+</html>
